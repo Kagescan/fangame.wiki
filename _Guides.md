@@ -1,0 +1,1 @@
+If you want to contribute to the project, but you don't (or do ?) have any experience in web programming, you are in the good place 👌 
