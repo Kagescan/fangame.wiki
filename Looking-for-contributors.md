@@ -54,10 +54,10 @@ Curious notes :
 ### Programming
 
 Programmers may :
-* put the illustrations, music, text and effects in the game. 
-* improve the current codebase
-* design and program mini-games, plugins and features, programming tools.
-* possibly contribute to the game engine by itself if it's necessary
+* :star: put the illustrations, music, text and effects in the game. 
+* :star: improve the current codebase
+* :star: design and program mini-games, plugins and features, programming tools.
+* :star: possibly contribute to the game engine by itself if it's necessary
 
 While the first point is basic and easy to code, the other points are the most exciting, but they also require more time and experience (still, don't self-censor).
 
